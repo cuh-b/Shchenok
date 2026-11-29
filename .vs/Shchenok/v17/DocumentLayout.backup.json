@@ -1,0 +1,164 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\DRibikauskas\\source\\repos\\Shchenok\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{974DDAD9-0A13-4271-B892-A25CDAED5618}|Shchenok\\Shchenok.vbproj|c:\\users\\dribikauskas\\source\\repos\\shchenok\\shchenok\\form4.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{974DDAD9-0A13-4271-B892-A25CDAED5618}|Shchenok\\Shchenok.vbproj|solutionrelative:shchenok\\form4.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{974DDAD9-0A13-4271-B892-A25CDAED5618}|Shchenok\\Shchenok.vbproj|C:\\Users\\DRibikauskas\\source\\repos\\Shchenok\\shchenok\\form1.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form",
+      "RelativeMoniker": "D:0:0:{974DDAD9-0A13-4271-B892-A25CDAED5618}|Shchenok\\Shchenok.vbproj|solutionrelative:shchenok\\form1.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{974DDAD9-0A13-4271-B892-A25CDAED5618}|Shchenok\\Shchenok.vbproj|C:\\Users\\DRibikauskas\\source\\repos\\Shchenok\\shchenok\\form1.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{974DDAD9-0A13-4271-B892-A25CDAED5618}|Shchenok\\Shchenok.vbproj|solutionrelative:shchenok\\form1.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{974DDAD9-0A13-4271-B892-A25CDAED5618}|Shchenok\\Shchenok.vbproj|C:\\Users\\DRibikauskas\\source\\repos\\Shchenok\\shchenok\\form3.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form",
+      "RelativeMoniker": "D:0:0:{974DDAD9-0A13-4271-B892-A25CDAED5618}|Shchenok\\Shchenok.vbproj|solutionrelative:shchenok\\form3.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{974DDAD9-0A13-4271-B892-A25CDAED5618}|Shchenok\\Shchenok.vbproj|C:\\Users\\DRibikauskas\\source\\repos\\Shchenok\\shchenok\\form4.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form",
+      "RelativeMoniker": "D:0:0:{974DDAD9-0A13-4271-B892-A25CDAED5618}|Shchenok\\Shchenok.vbproj|solutionrelative:shchenok\\form4.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{00000000-0000-0000-0000-000000000000}|\u003CSolution\u003E|Shchenok||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{974DDAD9-0A13-4271-B892-A25CDAED5618}|Shchenok\\Shchenok.vbproj|C:\\Users\\DRibikauskas\\source\\repos\\Shchenok\\shchenok\\form2.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form",
+      "RelativeMoniker": "D:0:0:{974DDAD9-0A13-4271-B892-A25CDAED5618}|Shchenok\\Shchenok.vbproj|solutionrelative:shchenok\\form2.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{974DDAD9-0A13-4271-B892-A25CDAED5618}|Shchenok\\Shchenok.vbproj|C:\\Users\\DRibikauskas\\source\\repos\\Shchenok\\shchenok\\form2.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{974DDAD9-0A13-4271-B892-A25CDAED5618}|Shchenok\\Shchenok.vbproj|solutionrelative:shchenok\\form2.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{974DDAD9-0A13-4271-B892-A25CDAED5618}|Shchenok\\Shchenok.vbproj|C:\\Users\\DRibikauskas\\source\\repos\\Shchenok\\shchenok\\form3.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{974DDAD9-0A13-4271-B892-A25CDAED5618}|Shchenok\\Shchenok.vbproj|solutionrelative:shchenok\\form3.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Shchenok",
+              "DocumentMoniker": "C:\\Users\\DRibikauskas\\source\\repos\\Shchenok\\Shchenok\\Shchenok.vbproj",
+              "RelativeDocumentMoniker": "Shchenok\\Shchenok.vbproj",
+              "ToolTip": "C:\\Users\\DRibikauskas\\source\\repos\\Shchenok\\Shchenok\\Shchenok.vbproj",
+              "RelativeToolTip": "Shchenok\\Shchenok.vbproj",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2026-11-29T19:49:25.308Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Form4.vb",
+              "DocumentMoniker": "C:\\Users\\DRibikauskas\\source\\repos\\Shchenok\\Shchenok\\Form4.vb",
+              "RelativeDocumentMoniker": "Shchenok\\Form4.vb",
+              "ToolTip": "C:\\Users\\DRibikauskas\\source\\repos\\Shchenok\\Shchenok\\Form4.vb",
+              "RelativeToolTip": "Shchenok\\Form4.vb",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2026-11-29T19:23:21.556Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Form4.vb [Design]",
+              "DocumentMoniker": "C:\\Users\\DRibikauskas\\source\\repos\\Shchenok\\Shchenok\\Form4.vb",
+              "RelativeDocumentMoniker": "Shchenok\\Form4.vb",
+              "ToolTip": "C:\\Users\\DRibikauskas\\source\\repos\\Shchenok\\Shchenok\\Form4.vb [Design]",
+              "RelativeToolTip": "Shchenok\\Form4.vb [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2026-11-29T19:20:12.08Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Form3.vb",
+              "DocumentMoniker": "C:\\Users\\DRibikauskas\\source\\repos\\Shchenok\\Shchenok\\Form3.vb",
+              "RelativeDocumentMoniker": "Shchenok\\Form3.vb",
+              "ToolTip": "C:\\Users\\DRibikauskas\\source\\repos\\Shchenok\\Shchenok\\Form3.vb",
+              "RelativeToolTip": "Shchenok\\Form3.vb",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2026-11-29T18:55:29.988Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Form3.vb [Design]",
+              "DocumentMoniker": "C:\\Users\\DRibikauskas\\source\\repos\\Shchenok\\Shchenok\\Form3.vb",
+              "RelativeDocumentMoniker": "Shchenok\\Form3.vb",
+              "ToolTip": "C:\\Users\\DRibikauskas\\source\\repos\\Shchenok\\Shchenok\\Form3.vb [Design]",
+              "RelativeToolTip": "Shchenok\\Form3.vb [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2026-11-29T18:50:34.192Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Form2.vb",
+              "DocumentMoniker": "C:\\Users\\DRibikauskas\\source\\repos\\Shchenok\\Shchenok\\Form2.vb",
+              "RelativeDocumentMoniker": "Shchenok\\Form2.vb",
+              "ToolTip": "C:\\Users\\DRibikauskas\\source\\repos\\Shchenok\\Shchenok\\Form2.vb",
+              "RelativeToolTip": "Shchenok\\Form2.vb",
+              "ViewState": "AgIAAAAAAAAAAAAAAAA4wCMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2026-11-29T18:44:37.86Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Form2.vb [Design]",
+              "DocumentMoniker": "C:\\Users\\DRibikauskas\\source\\repos\\Shchenok\\Shchenok\\Form2.vb",
+              "RelativeDocumentMoniker": "Shchenok\\Form2.vb",
+              "ToolTip": "C:\\Users\\DRibikauskas\\source\\repos\\Shchenok\\Shchenok\\Form2.vb [Design]",
+              "RelativeToolTip": "Shchenok\\Form2.vb [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2026-11-29T18:43:33.087Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Form1.vb",
+              "DocumentMoniker": "C:\\Users\\DRibikauskas\\source\\repos\\Shchenok\\Shchenok\\Form1.vb",
+              "RelativeDocumentMoniker": "Shchenok\\Form1.vb",
+              "ToolTip": "C:\\Users\\DRibikauskas\\source\\repos\\Shchenok\\Shchenok\\Form1.vb",
+              "RelativeToolTip": "Shchenok\\Form1.vb",
+              "ViewState": "AgIAAAAAAAAAAAAAAAA6wAAAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2026-11-29T18:29:10.219Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Form1.vb [Design]",
+              "DocumentMoniker": "C:\\Users\\DRibikauskas\\source\\repos\\Shchenok\\Shchenok\\Form1.vb",
+              "RelativeDocumentMoniker": "Shchenok\\Form1.vb",
+              "ToolTip": "C:\\Users\\DRibikauskas\\source\\repos\\Shchenok\\Shchenok\\Form1.vb [Design]",
+              "RelativeToolTip": "Shchenok\\Form1.vb [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2026-11-29T18:27:15.389Z",
+              "EditorCaption": " [Design]"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

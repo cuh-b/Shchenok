@@ -1,0 +1,16 @@
+C:\Users\DRibikauskas\source\repos\Shchenok\Shchenok\bin\Release\Shchenok.exe.config
+C:\Users\DRibikauskas\source\repos\Shchenok\Shchenok\bin\Release\Shchenok.exe
+C:\Users\DRibikauskas\source\repos\Shchenok\Shchenok\bin\Release\Shchenok.pdb
+C:\Users\DRibikauskas\source\repos\Shchenok\Shchenok\bin\Release\Shchenok.xml
+C:\Users\DRibikauskas\source\repos\Shchenok\Shchenok\obj\Release\Shchenok.vbproj.AssemblyReference.cache
+C:\Users\DRibikauskas\source\repos\Shchenok\Shchenok\obj\Release\Shchenok.Form1.resources
+C:\Users\DRibikauskas\source\repos\Shchenok\Shchenok\obj\Release\Shchenok.Form2.resources
+C:\Users\DRibikauskas\source\repos\Shchenok\Shchenok\obj\Release\Shchenok.Form3.resources
+C:\Users\DRibikauskas\source\repos\Shchenok\Shchenok\obj\Release\Shchenok.Form4.resources
+C:\Users\DRibikauskas\source\repos\Shchenok\Shchenok\obj\Release\Shchenok.Resources.resources
+C:\Users\DRibikauskas\source\repos\Shchenok\Shchenok\obj\Release\Shchenok.vbproj.GenerateResource.cache
+C:\Users\DRibikauskas\source\repos\Shchenok\Shchenok\obj\Release\Shchenok.vbproj.CoreCompileInputs.cache
+C:\Users\DRibikauskas\source\repos\Shchenok\Shchenok\obj\Release\Shchenok.exe
+C:\Users\DRibikauskas\source\repos\Shchenok\Shchenok\obj\Release\Shchenok.xml
+C:\Users\DRibikauskas\source\repos\Shchenok\Shchenok\obj\Release\Shchenok.pdb
+C:\Users\DRibikauskas\source\repos\Shchenok\Shchenok\obj\Release\Shchenok.exe.config

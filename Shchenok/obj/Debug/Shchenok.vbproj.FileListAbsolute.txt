@@ -1,0 +1,16 @@
+C:\Users\DRibikauskas\source\repos\Shchenok\Shchenok\bin\Debug\Shchenok.exe.config
+C:\Users\DRibikauskas\source\repos\Shchenok\Shchenok\bin\Debug\Shchenok.exe
+C:\Users\DRibikauskas\source\repos\Shchenok\Shchenok\bin\Debug\Shchenok.pdb
+C:\Users\DRibikauskas\source\repos\Shchenok\Shchenok\bin\Debug\Shchenok.xml
+C:\Users\DRibikauskas\source\repos\Shchenok\Shchenok\obj\Debug\Shchenok.vbproj.AssemblyReference.cache
+C:\Users\DRibikauskas\source\repos\Shchenok\Shchenok\obj\Debug\Shchenok.Form1.resources
+C:\Users\DRibikauskas\source\repos\Shchenok\Shchenok\obj\Debug\Shchenok.Resources.resources
+C:\Users\DRibikauskas\source\repos\Shchenok\Shchenok\obj\Debug\Shchenok.vbproj.GenerateResource.cache
+C:\Users\DRibikauskas\source\repos\Shchenok\Shchenok\obj\Debug\Shchenok.vbproj.CoreCompileInputs.cache
+C:\Users\DRibikauskas\source\repos\Shchenok\Shchenok\obj\Debug\Shchenok.exe
+C:\Users\DRibikauskas\source\repos\Shchenok\Shchenok\obj\Debug\Shchenok.xml
+C:\Users\DRibikauskas\source\repos\Shchenok\Shchenok\obj\Debug\Shchenok.pdb
+C:\Users\DRibikauskas\source\repos\Shchenok\Shchenok\obj\Debug\Shchenok.exe.config
+C:\Users\DRibikauskas\source\repos\Shchenok\Shchenok\obj\Debug\Shchenok.Form2.resources
+C:\Users\DRibikauskas\source\repos\Shchenok\Shchenok\obj\Debug\Shchenok.Form3.resources
+C:\Users\DRibikauskas\source\repos\Shchenok\Shchenok\obj\Debug\Shchenok.Form4.resources

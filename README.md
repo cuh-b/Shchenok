@@ -10,7 +10,7 @@ A harmless, self-contained **VB.NET Windows Forms** desktop prank built in Visua
 
 Grab the standalone executable directly from the Releases page (no installer or extra dependencies required on Windows 10/11):
 
-* **[Download Shchenok.exe (v1)]([https://github.com](https://github.com/cuh-b/Shchenok/releases/download/software/Shchenok.exe))**
+**[Download Shchenok v1.0](https://github.com/cuh-b/Shchenok/releases/download/software/Shchenok.exe)**
 
 ---
 

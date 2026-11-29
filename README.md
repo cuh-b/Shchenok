@@ -14,20 +14,11 @@ Grab the standalone executable directly from the Releases page (no installer or 
 
 ---
 
-## 🎬 How It Works
-
-1. **The Starter Window (`Form1`):** Greets you with a custom banner of my dog and a *"Continyoo"* button.
-2. **Fake Archive Lockout (`Form2`):** Opens a modal password prompt (`0/2 attempts`). Any password counts as incorrect; after 2 attempts, the main show begins.
-3. **Borderless Fullscreen Takeover (`Form3`):** Switches to a pitch-black borderless fullscreen window (`Alt + F4` disabled, global **`F7`** kill-switch active) with a 10-second countdown.
-4. **Dynamic Message Sequence & Self-Destruct (`Form4`):** Cycles through 9 messages every 5 seconds while dynamically resizing the dialog height to fit each line, then launches `cmd.exe` in `C:\Windows\System32` and types out a self-destruct command (`taskill` → 4-second pause → `taskkill /f /im shchenok.exe`) to close itself cleanly.
-
----
-
 ## 🛠️ What VB.NET Learners Can Study Here
 
 This project is open source under the **MIT License** so anyone learning **VB.NET** and **Windows Forms** can explore practical desktop concepts with zero third-party libraries:
 
-* **Multi-Form Chaining & Modal Dialogs:** Using `.ShowDialog(Me)` to lock parent forms cleanly across `Form1` → `Form2` → `Form3` → `Form4`.
+* **Multi-Form Chaining & Modal Dialogs:** Locking parent forms cleanly across multiple Windows Forms using `.ShowDialog(Me)`.
 * **Win32 API Interop (`DllImport`):** Registering a system-wide **`F7`** emergency exit hotkey via `user32.dll` (`RegisterHotKey` / `UnregisterHotKey`) and handling `WM_HOTKEY` in `WndProc`.
 * **Dynamic Auto-Height Word Wrapping:** Measuring wrapped text height with `TextRenderer.MeasureText(..., TextFormatFlags.WordBreak)` and resizing `ClientSize` dynamically.
 * **Async Timers & Process Automation:** Using `Async`/`Await` with `Task.Delay`, `ProcessStartInfo`, and `SendKeys.SendWait` without freezing the UI thread.

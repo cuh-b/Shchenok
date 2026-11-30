@@ -48,10 +48,10 @@ Partial Class Form3
         Me.Label2.ForeColor = System.Drawing.SystemColors.ButtonHighlight
         Me.Label2.Location = New System.Drawing.Point(13, 53)
         Me.Label2.Name = "Label2"
-        Me.Label2.Size = New System.Drawing.Size(888, 19)
+        Me.Label2.Size = New System.Drawing.Size(965, 19)
         Me.Label2.TabIndex = 1
-        Me.Label2.Text = "Your personal files and system files have been overwritten with zeroes, so you ha" &
-    "ve no chance of getting them back ;)"
+        Me.Label2.Text = "Your personal files and system files have been deleted (not overwritten, deleted)" &
+    ", so you have no chance of getting them back ;)"
         '
         'Label3
         '
@@ -75,6 +75,9 @@ Partial Class Form3
         Me.Label4.TabIndex = 3
         Me.Label4.Text = "We've also fried your motherboard's firmware, and any remaining files will be del" &
     "eted after ------"
+        '
+        'Timer1
+        '
         '
         'Form3
         '
